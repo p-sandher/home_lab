@@ -37,7 +37,7 @@ Phase 8 - Automation
 Phase 9 - Leveraging AI
 
 ### Repostiory Structure
-
+```
 home_lab/
 ├── bootstrap/
 │   └── argocd/
@@ -45,7 +45,9 @@ home_lab/
 ├── workloads/
 │   └── nginx/
 ├── infrastructure/
+├── learnings_and_fndings/
 └── README.md
+```
 
 ### Learning Methodology 
 
